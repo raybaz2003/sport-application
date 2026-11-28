@@ -1,14 +1,14 @@
 {
   "id": "2024-04-29_18-13-10",
-  "name": "Vélo elliptique",
-  "description": "Tenez-vous sur les pédales du vélo elliptique, les mains sur les poignées. Commencez à pédaler pour activer la machine. Pédalez à un rythme confortable. Vous pouvez ajuster la résistance et l’inclinaison pour augmenter l’intensité de l’exercice.",
+  "name": "Elliptical trainer",
+  "description": "Stand on the pedals of the elliptical trainer with your hands on the handles. Start pedalling to switch the machine on, then keep a comfortable pace. You can raise the resistance and the incline to make the exercise harder.",
   "difficulty": 1,
   "muscles": [
     "Quadriceps",
-    "Ischio-jambiers",
-    "Fessiers",
-    "Mollets",
-    "Coeur"
+    "Hamstrings",
+    "Glutes",
+    "Calves",
+    "Heart"
   ],
   "category": "",
   "exerciseType": "DURATION"

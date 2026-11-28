@@ -1,14 +1,14 @@
 {
   "id": "2024-04-29_18-15-48",
-  "name": "Course à pied",
-  "description": "Tenez-vous droit avec vos pieds écartés à la largeur des hanches. Vos bras doivent être détendus à vos côtés. Commencez à courir en déplaçant un pied devant l’autre à un rythme rapide. Vos bras doivent se balancer naturellement avec chaque pas.",
+  "name": "Running",
+  "description": "Stand straight with your feet hip-width apart and your arms relaxed at your sides. Start running by placing one foot in front of the other at a quick pace. Let your arms swing naturally with each step.",
   "difficulty": 2,
   "muscles": [
-    "Coeur",
-    "Ischio-jambiers",
+    "Heart",
+    "Hamstrings",
     "Quadriceps",
-    "Mollets",
-    "Fessiers"
+    "Calves",
+    "Glutes"
   ],
   "category": "",
   "exerciseType": "DISTANCE"

@@ -41,7 +41,7 @@
                 <RowConstraints percentHeight="25.0" />
                 <RowConstraints percentHeight="25.0" />
             </rowConstraints>
-            <Label prefHeight="35.0" prefWidth="237.0" styleClass="large-font-size" text="Catégorie"
+            <Label prefHeight="35.0" prefWidth="237.0" styleClass="large-font-size" text="Category"
                    GridPane.columnIndex="1" GridPane.rowIndex="1"/>
             <Label fx:id="categoryLabel" prefHeight="83.0" prefWidth="235.0" styleClass="normal-font-size"
                    GridPane.columnIndex="2" GridPane.rowIndex="1"/>
@@ -60,7 +60,7 @@
                    GridPane.rowIndex="3"/>
             <Label fx:id="typeLabel" prefHeight="100.0" prefWidth="200.0" styleClass="normal-font-size"
                    GridPane.columnIndex="2" GridPane.rowIndex="3"/>
-            <Label prefHeight="31.0" prefWidth="245.0" styleClass="large-font-size" text="Difficulté"
+            <Label prefHeight="31.0" prefWidth="245.0" styleClass="large-font-size" text="Difficulty"
                    GridPane.columnIndex="1" GridPane.rowIndex="4"/>
             <Rating fx:id="difficultyRating" maxHeight="1.0" maxWidth="1.0" minHeight="30.0" prefHeight="1.0" prefWidth="1.0" rating="3.0" GridPane.columnIndex="2" GridPane.halignment="LEFT" GridPane.rowIndex="4" />
             <padding>
@@ -72,7 +72,7 @@
 
         </GridPane>
         <VBox>
-            <Label prefHeight="61.0" prefWidth="506.0" styleClass="large-font-size" text="Muscles entraînés">
+            <Label prefHeight="61.0" prefWidth="506.0" styleClass="large-font-size" text="Muscles worked">
                 <padding>
                     <Insets left="20.0" top="15.0"/>
                 </padding>

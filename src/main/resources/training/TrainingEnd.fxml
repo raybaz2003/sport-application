@@ -10,7 +10,7 @@
 <AnchorPane xmlns:fx="http://javafx.com/fxml/1" prefHeight="1080.0" prefWidth="1920.0" stylesheets="@../main.css"
             xmlns="http://javafx.com/javafx/21" fx:controller="ulb.views.specific.trainingview.TrainingViewController">
     <Label fx:id="congratulationsLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="687.0" layoutY="158.0"
-           styleClass="very-huge-font-size" text="Félicitations !" AnchorPane.leftAnchor="0.0"
+           styleClass="very-huge-font-size" text="Congratulations!" AnchorPane.leftAnchor="0.0"
            AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="200.0"/>
     <HBox alignment="CENTER" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="350.0">
         <ImageView fitHeight="300" fitWidth="300">

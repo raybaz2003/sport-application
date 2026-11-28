@@ -17,9 +17,9 @@
             xmlns="http://javafx.com/javafx/21" fx:controller="ulb.views.specific.trainingview.TrainingViewController">
     <VBox alignment="TOP_CENTER" spacing="10.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="0.0"
           AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="20.0">
-        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" styleClass="huge-font-size" text="Pause"
+        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" styleClass="huge-font-size" text="Break"
                VBox.vgrow="NEVER"/>
-        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" styleClass="large-font-size" text="Prenez une pause"
+        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" styleClass="large-font-size" text="Take a break"
                VBox.vgrow="NEVER"/>
         <Label fx:id="pauseTimer" alignment="CENTER" maxWidth="1920.0" prefHeight="124.0" prefWidth="1920.0"
                styleClass="very-huge-font-size">

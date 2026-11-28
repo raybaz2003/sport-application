@@ -22,7 +22,7 @@ public class ViewConstants {
     /****************************************************************************************
      AlertBox constants
      ****************************************************************************************/
-    public static final String ALERT_BOX_HEADER_CAUSE_TEXT_FORMAT = ", causée par : %s";
+    public static final String ALERT_BOX_HEADER_CAUSE_TEXT_FORMAT = ", caused by: %s";
 
 
     /****************************************************************************************
@@ -61,27 +61,27 @@ public class ViewConstants {
      FormViewController constants
      ****************************************************************************************/
     public static final int DEFAULT_VBOX_VGAP = 5;
-    public static final String SELECTED_EXERCISE_TEXT_FORMAT = "Sélection : %s";
-    public static final String SAVE_BUTTON_TEXT = "Enregistrer";
+    public static final String SELECTED_EXERCISE_TEXT_FORMAT = "Selected: %s";
+    public static final String SAVE_BUTTON_TEXT = "Save";
 
 
     /****************************************************************************************
      TrainingViewController constants
      ****************************************************************************************/
-    public static final String LAST_EXERCISE_BUTTON_TEXT = "Terminer";
-    public static final String NEXT_EXERCISE_BUTTON_TEXT = "Exercice suivant";
-    public static final String SKIP_EXERCISE_BUTTON_TEXT = "Passer";
-    public static final String SINGULAR_REPETITIONS_TEXT = "répétition";
-    public static final String PLURAL_REPETITIONS_TEXT = "répétitions";
-    public static final String SINGULAR_MEASUREMENT_UNIT = "mètre";
-    public static final String PLURAL_MEASUREMENT_UNIT = "mètres";
-    public static final String SINGULAR_TIME_MEASUREMENT_UNIT = "seconde";
-    public static final String PLURAL_TIME_MEASUREMENT_UNIT = "secondes";
-    public static final String SINGULAR_SERIES_TEXT = "série";
-    public static final String PLURAL_SERIES_TEXT = "séries";
-    public static final String INSTRUCTIONS_TEXT_FORMAT = "Faites %d %s de %d %s";
+    public static final String LAST_EXERCISE_BUTTON_TEXT = "Finish";
+    public static final String NEXT_EXERCISE_BUTTON_TEXT = "Next exercise";
+    public static final String SKIP_EXERCISE_BUTTON_TEXT = "Skip";
+    public static final String SINGULAR_REPETITIONS_TEXT = "repetition";
+    public static final String PLURAL_REPETITIONS_TEXT = "repetitions";
+    public static final String SINGULAR_MEASUREMENT_UNIT = "meter";
+    public static final String PLURAL_MEASUREMENT_UNIT = "meters";
+    public static final String SINGULAR_TIME_MEASUREMENT_UNIT = "second";
+    public static final String PLURAL_TIME_MEASUREMENT_UNIT = "seconds";
+    public static final String SINGULAR_SERIES_TEXT = "set";
+    public static final String PLURAL_SERIES_TEXT = "sets";
+    public static final String INSTRUCTIONS_TEXT_FORMAT = "Do %d %s of %d %s";
     public static final String DIGIT_SPACE_STRING_FORMAT = "%d %s";
-    public static final String NEXT_EXERCISE_LABEL_FORMAT = "À venir : %s";
+    public static final String NEXT_EXERCISE_LABEL_FORMAT = "Up next: %s";
 
     /****************************************************************************************
      * Image paths

@@ -5,10 +5,10 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>ulb</groupId>
-  <artifactId>infof307</artifactId>
+  <artifactId>vitalfit</artifactId>
   <version>1.0-SNAPSHOT</version>
   <packaging>jar</packaging>
-  <name>infof307</name>
+  <name>VitalFit</name>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -30,7 +30,7 @@
     <dependency>
       <groupId>org.controlsfx</groupId>
       <artifactId>controlsfx</artifactId>
-      <version>11.1.0</version> <!-- Or the latest version -->
+      <version>11.1.0</version>
     </dependency>
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
@@ -40,14 +40,14 @@
       <dependency>
           <groupId>org.junit.jupiter</groupId>
           <artifactId>junit-jupiter</artifactId>
-          <version>RELEASE</version>
+          <version>5.10.2</version>
           <scope>test</scope>
       </dependency>
-    <!-- Ajout de Mockito pour les tests unitaires -->
+    <!-- Mockito for unit tests -->
     <dependency>
       <groupId>org.mockito</groupId>
       <artifactId>mockito-core</artifactId>
-      <version>4.0.0</version>
+      <version>5.11.0</version>
       <scope>test</scope>
     </dependency>
 
@@ -105,7 +105,7 @@
         <configuration>
           <archive>
             <manifest>
-              <mainClass>ulb.Main</mainClass> <!-- Remplacez par votre classe principale -->
+              <mainClass>ulb.Main</mainClass>
             </manifest>
           </archive>
           <descriptorRefs>

@@ -45,7 +45,7 @@
                </ImageView>
            </HBox>
            <Button id="launchExerciseButton" mnemonicParsing="false" onAction="#onNextExerciseButtonClick"
-                   styleClass="large-font-size" text="Commencer" AnchorPane.bottomAnchor="20.0"
+                   styleClass="large-font-size" text="Start" AnchorPane.bottomAnchor="20.0"
                    AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0"/>
        </AnchorPane>
    </center>

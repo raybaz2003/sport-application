@@ -1,26 +1,26 @@
 .root {
 
-    -primary-color: #0d151d; /* bleu foncé */
-    -secondary-color: #283037; /* gris pale */
+    -primary-color: #0d151d; /* dark blue */
+    -secondary-color: #283037; /* dark grey */
 
-    -button-color: #253b52; /* rouge */
+    -button-color: #253b52; /* steel blue */
     -button-color-hover: #273c52;
-    -button-color-clicked: #355475; /* rouge foncé */
-    -button-color-text: #ffffff; /* blanc */
+    -button-color-clicked: #355475; /* lighter steel blue */
+    -button-color-text: #ffffff; /* white */
 
     -button2-color: #cad8e7;
     -button2-color-hover: #86a6c8;
     -button2-color-clicked: #82a5c9;
-    -button2-color-text: #000000; /* blanc */
+    -button2-color-text: #000000; /* black */
 
-    -text-color: #ffffff; /* blanc */
-    -suggestion-color: gray; /* blanc */
-    -border-color: #e5e5e5; /* gris pale */
+    -text-color: #ffffff; /* white */
+    -suggestion-color: gray; /* grey */
+    -border-color: #e5e5e5; /* light grey */
 
-    -list-color: #162736; /* bleu pale */
-    -list-color-hover: #131e2a; /* bleu pale */
+    -list-color: #162736; /* navy */
+    -list-color-hover: #131e2a; /* darker navy */
 
-    -sidebar-button: #162736 /* bleu foncé */;
+    -sidebar-button: #162736; /* navy */
 
     -fx-font-family: "Circular Std Medium";
     -fx-background-color: -primary-color;
@@ -293,14 +293,14 @@
 }
 
 
-.scroll-pane { /* Utilisée pour le textArea */
+.scroll-pane { /* Used for the TextArea */
     -fx-background: transparent;
     -fx-border-style: none;
 }
 
-/* Style pour la barre de défilement */
+/* Scroll bar style */
 .scroll-bar:vertical .thumb {
-    -fx-background-color: -suggestion-color; /* couleur du pouce de la barre de défilement */
+    -fx-background-color: -suggestion-color; /* scroll bar thumb colour */
     -fx-min-height: 10px;
 }
 
@@ -329,22 +329,22 @@
 }
 
 .radio-button .radio .dot {
-    -fx-opacity: 0; /* Rend la marque totalement transparente */
+    -fx-opacity: 0; /* hide the default mark */
 }
 
 .radio-button .radio {
-    -fx-background-color: -button-color-text; /* Couleur de fond du cercle lorsqu'il n'est pas sélectionné */
-    -fx-background-radius: 50%; /* Rend le fond parfaitement rond */
+    -fx-background-color: -button-color-text; /* circle background when not selected */
+    -fx-background-radius: 50%; /* fully round background */
 }
 
 .radio-button:selected .radio {
-    -fx-background-color: -button2-color-hover; /* Couleur de fond du cercle lorsqu'il est sélectionné */
-    -fx-background-radius: 50%; /* Garde le fond rond */
+    -fx-background-color: -button2-color-hover; /* circle background when selected */
+    -fx-background-radius: 50%; /* keep the background round */
 }
 
 .radio-button .radio, .radio-button:selected .radio {
     -fx-background-insets: 0;
-    -fx-padding: 5; /* Ajustez la taille du cercle */
+    -fx-padding: 5; /* circle size */
 }
 
 #nextExerciseButton, #launchExerciseButton, #trainingEndButton {

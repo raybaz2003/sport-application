@@ -50,7 +50,7 @@ public abstract class FormViewController extends Alertable {
 
     public void showInvalidFieldsMessage(String message) {
         errorFormLabel.setText(message);
-        AppLogger.info("Fomulaire invalide");
+        AppLogger.info("Invalid form");
     }
 
     /**

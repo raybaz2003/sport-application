@@ -1,13 +1,13 @@
 {
   "id": "2024-04-29_17-52-44",
-  "name": "Pompes diamant",
-  "description": "Commencez en position de planche, mais avec les mains rapprochées sous votre poitrine de sorte que vos pouces et vos index se touchent, formant une forme de diamant.  En gardant le corps droit, pliez les coudes pour abaisser votre corps vers le sol. Essayez de descendre jusqu’à ce que votre poitrine touche presque le sol. Poussez votre corps vers le haut en étendant complètement vos bras, tout en maintenant votre corps droit.",
+  "name": "Diamond push-ups",
+  "description": "Start in a plank position, but with your hands close together under your chest so that your thumbs and index fingers touch and form a diamond shape. Keeping your body straight, bend your elbows to lower your body towards the floor. Go down until your chest almost touches the floor. Push your body back up by fully extending your arms, keeping your body straight.",
   "difficulty": 4,
   "muscles": [
     "Triceps",
-    "Pectoraux",
-    "Deltoïdes"
+    "Pectorals",
+    "Deltoids"
   ],
-  "category": "Pompes",
+  "category": "Push-ups",
   "exerciseType": "REPETITIONS"
 }

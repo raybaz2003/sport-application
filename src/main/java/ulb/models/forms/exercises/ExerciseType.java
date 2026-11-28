@@ -5,10 +5,10 @@ package ulb.models.forms.exercises;
  * It contains the label of the exercise parameter and the label of the radio button associated with the exercise type.
  */
 public enum ExerciseType {
-    REPETITIONS("Répétitions :", "Répétitions"),
-    DISTANCE("Distance (m) :", "Distance"),
-    DURATION("Durée (s) :", "Durée"),
-    PAUSE("Pause (s) :", "Pause"),
+    REPETITIONS("Repetitions:", "Repetitions"),
+    DISTANCE("Distance (m):", "Distance"),
+    DURATION("Duration (s):", "Duration"),
+    PAUSE("Break (s):", "Break"),
     ERROR("Error", "Error");
 
     private final String exerciseLabelParameter;

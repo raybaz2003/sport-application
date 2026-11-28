@@ -37,7 +37,7 @@
                    <Image url="@img/exerciseIcon.png"/>
                </ImageView>
                <Button mnemonicParsing="false" onAction="#goToExercisesView" prefHeight="50.0" prefWidth="160.0"
-                       text="Exercices">
+                       text="Exercises">
                    <styleClass>
                        <String fx:value="SidebarButton"/>
                        <String fx:value="normal-font-size"/>
@@ -56,7 +56,7 @@
                    <Image url="@img/programIcon.png"/>
                </ImageView>
                <Button mnemonicParsing="false" onAction="#goToProgramsView" prefHeight="50.0" prefWidth="160.0"
-                       text="Programmes">
+                       text="Programs">
                    <styleClass>
                        <String fx:value="SidebarButton"/>
                        <String fx:value="normal-font-size"/>
@@ -75,7 +75,7 @@
                    <Image url="@img/exit.png"/>
                </ImageView>
                <Button mnemonicParsing="false" onAction="#exitProgram" prefHeight="50.0" prefWidth="160.0"
-                       text="Quitter">
+                       text="Quit">
                    <HBox.margin>
                        <Insets/>
                    </HBox.margin>
@@ -100,12 +100,12 @@
                  AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="50.0">
                <VBox prefWidth="1000.0" spacing="20.0" stylesheets="@main.css">
                    <Label prefHeight="31.0" prefWidth="1000.0" styleClass="very-huge-font-size" stylesheets="@main.css"
-                          text="Bienvenue"/>
+                          text="Welcome"/>
                    <Label styleClass="large-font-size"
-                          text="VitalFit vous donne les outils nécessaires afin de créer des séances d'entraînement uniques qui vous propulseront vers votre plein potentiel."
+                          text="VitalFit gives you the tools to build your own workouts and reach your full potential."
                           wrapText="true"/>
                    <Label styleClass="large-font-size"
-                          text="Naviguez d'abord dans les menus Exercices et Programmes pour commencer !"
+                          text="Start by opening the Exercises and Programs menus!"
                           wrapText="true"/>
                </VBox>
                <VBox HBox.hgrow="ALWAYS"/>

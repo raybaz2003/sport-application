@@ -42,7 +42,7 @@
                 <Insets left="20.0" right="20.0" />
             </padding>
             <Label styleClass="large-font-size" text="Description"/>
-            <Label styleClass="large-font-size" text="Difficulté" GridPane.rowIndex="1"/>
+            <Label styleClass="large-font-size" text="Difficulty" GridPane.rowIndex="1"/>
             <ScrollPane fitToWidth="true" hbarPolicy="NEVER" style="-fx-background-color: transparent;"
                         GridPane.columnIndex="1" GridPane.hgrow="NEVER">
                 <TextFlow fx:id="descriptionTextFlow" prefHeight="39.0" prefWidth="271.0">
@@ -74,26 +74,26 @@
                     <Insets />
                 </opaqueInsets>
                 <Label fx:id="selectedExerciseLabel" alignment="CENTER" maxWidth="1.7976931348623157E308"
-                       prefHeight="30.0" styleClass="small-font-size" text="Sélection :" GridPane.columnSpan="6"
+                       prefHeight="30.0" styleClass="small-font-size" text="Selected:" GridPane.columnSpan="6"
                        GridPane.halignment="CENTER" GridPane.hgrow="ALWAYS" GridPane.valignment="TOP">
                     <GridPane.margin>
                         <Insets />
                     </GridPane.margin>
                 </Label>
                 <Label fx:id="exerciseTypeLabel" alignment="CENTER_RIGHT" prefHeight="35.0" prefWidth="445.0"
-                       styleClass="small-font-size" text="Répétition" GridPane.rowIndex="1">
+                       styleClass="small-font-size" text="Repetitions" GridPane.rowIndex="1">
                     <padding>
                         <Insets left="5.0" right="5.0" />
                     </padding>
                 </Label>
                 <Label fx:id="pauseLabel" alignment="CENTER_RIGHT" prefHeight="35.0" prefWidth="421.0"
-                       styleClass="small-font-size" text="Pause (s) :" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                       styleClass="small-font-size" text="Rest (s):" GridPane.columnIndex="2" GridPane.rowIndex="1">
                     <padding>
                         <Insets left="10.0" right="10.0" />
                     </padding>
                 </Label>
                 <Label fx:id="seriesLabel" alignment="CENTER_RIGHT" prefHeight="35.0" prefWidth="445.0"
-                       styleClass="small-font-size" text="Séries :" GridPane.columnIndex="4" GridPane.rowIndex="1">
+                       styleClass="small-font-size" text="Sets:" GridPane.columnIndex="4" GridPane.rowIndex="1">
                     <padding>
                         <Insets left="10.0" right="10.0" />
                     </padding>
@@ -141,7 +141,7 @@
                 <RowConstraints vgrow="NEVER" />
                 <RowConstraints minHeight="10.0" vgrow="SOMETIMES" />
             </rowConstraints>
-            <Label alignment="CENTER" maxWidth="1.7976931348623157E308" styleClass="normal-font-size" text="Programme"
+            <Label alignment="CENTER" maxWidth="1.7976931348623157E308" styleClass="normal-font-size" text="Program"
                    GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.hgrow="ALWAYS"/>
             <StackPane maxWidth="1.7976931348623157E308" GridPane.columnSpan="3" GridPane.rowIndex="1">
                 <AnchorPane fx:id="programViewAnchorPane" maxWidth="1.7976931348623157E308" prefWidth="400.0"
@@ -166,7 +166,7 @@
         <BorderPane maxWidth="1.7976931348623157E308">
             <center>
                 <Button fx:id="launchProgramButton" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false"
-                        onAction="#onLaunchProgramButtonClick" prefHeight="60.0" prefWidth="175.0" text="Démarrer"
+                        onAction="#onLaunchProgramButtonClick" prefHeight="60.0" prefWidth="175.0" text="Start"
                         BorderPane.alignment="CENTER">
                     <styleClass>
                         <String fx:value="start-program-button"/>
@@ -178,7 +178,7 @@
                 <Insets bottom="10.0" />
             </VBox.margin>
             <right>
-                <Button fx:id="modifyProgramButton" mnemonicParsing="false" prefHeight="60.0" text="Modifier"
+                <Button fx:id="modifyProgramButton" mnemonicParsing="false" prefHeight="60.0" text="Edit"
                         BorderPane.alignment="CENTER">
                     <BorderPane.margin>
                         <Insets right="10.0" />
@@ -191,7 +191,7 @@
             </right>
             <left>
                 <Button focusTraversable="false" mnemonicParsing="false" prefWidth="132.0"
-                        text="Ne pas retirer, c'est pour centrer Soumettre" visible="false"
+                        text="Spacer (keeps Submit centered)" visible="false"
                         BorderPane.alignment="CENTER">
                     <BorderPane.margin>
                         <Insets left="10.0"/>

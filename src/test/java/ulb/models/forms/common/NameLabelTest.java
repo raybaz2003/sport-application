@@ -13,7 +13,7 @@ class NameLabelTest {
 
     @Test
     void nameLabelNameReturnsCorrectName() {
-        assertEquals("Vos exercices", NameLabel.EXERCISE.getName());
-        assertEquals("Vos programmes", NameLabel.PROGRAM.getName());
+        assertEquals("Your exercises", NameLabel.EXERCISE.getName());
+        assertEquals("Your programs", NameLabel.PROGRAM.getName());
     }
 }

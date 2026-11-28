@@ -275,7 +275,7 @@ public class TrainingViewController extends Alertable {
     public void updateProgressBar(double previousProgress, double currentProgress) {
         Timeline timeline = new Timeline(
                 new KeyFrame(Duration.ZERO, new KeyValue(trainingProgressBar.progressProperty(), previousProgress)),
-                new KeyFrame(Duration.seconds(0.7), new KeyValue(trainingProgressBar.progressProperty(), currentProgress, Interpolator.EASE_BOTH)) // Transition vers l'étape suivante, par exemple +0.2
+                new KeyFrame(Duration.seconds(0.7), new KeyValue(trainingProgressBar.progressProperty(), currentProgress, Interpolator.EASE_BOTH)) // Animate towards the next step, e.g. +0.2
         );
         timeline.play();
     }

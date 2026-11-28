@@ -1,10 +1,10 @@
 {
   "id": "2024-04-29_17-55-46",
-  "name": "Abdos",
-  "description": "Allongez-vous sur le dos, les genoux pliés et les pieds à plat sur le sol. Placez vos mains derrière votre tête ou croisez-les sur votre poitrine. Contractez vos muscles abdominaux et soulevez votre haut du corps vers vos genoux. Assurez-vous de ne pas tirer sur votre cou avec vos mains.  Abaissez lentement votre haut du corps vers le sol.",
+  "name": "Crunches",
+  "description": "Lie on your back with your knees bent and your feet flat on the floor. Place your hands behind your head or cross them over your chest. Contract your abdominal muscles and lift your upper body towards your knees. Do not pull on your neck with your hands. Slowly lower your upper body back to the floor.",
   "difficulty": 3,
   "muscles": [
-    "Abdominaux"
+    "Abdominals"
   ],
   "category": "",
   "exerciseType": "REPETITIONS"

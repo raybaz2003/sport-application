@@ -64,7 +64,7 @@ public abstract class FormController extends Controller implements FormListener 
      * @param result The validation result.
      */
     private void sendExceptionsToView(ValidationResult result) {
-        String errorMessage = "Formulaire invalide: ";
+        String errorMessage = "Invalid form: ";
         int i = 1;
 
         for (InvalidFieldException e : result.getExceptions()) {
@@ -86,7 +86,7 @@ public abstract class FormController extends Controller implements FormListener 
         mainController.updateEntryList();
         changeView(previewScope, viewController.getRootPane(), viewController);
         mainController.launchFormInPreviewMode(validatedFormID);
-        String formType = previewScope == FxmlName.EXERCISE_FORM ? "d'exercice" : "de programme";
-        AppLogger.info(String.format("Formulaire %s validé et enregistré.", formType));
+        String formType = previewScope == FxmlName.EXERCISE_FORM ? "Exercise" : "Program";
+        AppLogger.info(String.format("%s form validated and saved.", formType));
     }
 }

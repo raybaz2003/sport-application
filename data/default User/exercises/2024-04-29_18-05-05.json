@@ -1,13 +1,13 @@
 {
   "id": "2024-04-29_18-05-05",
-  "name": "Planche latérale",
-  "description": "Commencez sur le côté avec un avant-bras sur le sol et l’autre bras le long du corps. Soulevez vos hanches pour former une ligne droite de la tête aux pieds",
+  "name": "Side plank",
+  "description": "Start on your side with one forearm on the floor and the other arm along your body. Lift your hips so that your body forms a straight line from head to feet.",
   "difficulty": 5,
   "muscles": [
-    "Abdominaux",
-    "Fessiers",
-    "Deltoïdes"
+    "Abdominals",
+    "Glutes",
+    "Deltoids"
   ],
-  "category": "Planche",
+  "category": "Plank",
   "exerciseType": "DURATION"
 }

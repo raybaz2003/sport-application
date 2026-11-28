@@ -1,4 +1,4 @@
-# Sport Training Planner — JavaFX desktop app
+# VitalFit — workout planner (JavaFX desktop app)
 
 A desktop application to create exercises, build training programs and follow a guided workout
 session with built-in timers. Written in **Java 21** with **JavaFX**, structured with an MVC
@@ -11,8 +11,6 @@ architecture, and covered by unit tests.
 **Languages and technologies:** Java 21 · JavaFX 21 (FXML) · ControlsFX · Jackson (JSON) ·
 Maven · JUnit 5 · Mockito
 
-The user interface is in French.
-
 ---
 
 ## Features
@@ -20,12 +18,12 @@ The user interface is in French.
 - **Exercises.** Create exercises with a name, a description, a difficulty level, a category
   (which groups variants of the same exercise, e.g. push-ups) and the muscles they work, picked on
   a muscle grid (19 muscle groups). Each exercise has a type: repetitions, distance (m),
-  duration (s) or pause (s).
+  duration (s) or break (s).
 - **Training programs.** Build a program by choosing existing exercises and setting, for each one,
-  the repetitions, distance or duration, the number of series and the rest time. Programs can be
+  the repetitions, distance or duration, the number of sets and the rest time between sets. Breaks can be inserted between exercises. Programs can be
   opened again and modified.
 - **Guided training session.** Start a program and the app walks you through it exercise by
-  exercise. Timed exercises and pauses run on an automatic countdown; repetition exercises wait
+  exercise. Timed exercises, rest periods and breaks run on an automatic countdown; repetition exercises wait
   for you to confirm. A summary screen closes the session.
 - **Local storage.** Everything is saved as JSON files in `data/default User/` (exercises,
   programs, categories, muscles), so the app works offline without a database server.
@@ -51,7 +49,7 @@ src/main/java/ulb/
 └── views/                    # FXML view controllers and custom JavaFX components
 src/main/resources/           # FXML layouts (forms, training screens) and images
 src/test/java/                # 28 JUnit 5 / Mockito test classes (models, services, repositories)
-data/default User/            # Sample data loaded at start-up
+data/default User/            # Sample data: 11 exercises, 6 categories, 3 programs
 ```
 
 - **Repository + Service layers** keep storage (JSON files) separate from business rules, so the
@@ -89,7 +87,7 @@ mvn test
 
 ```bash
 mvn clean package
-java -jar target/infof307-1.0-SNAPSHOT-jar-with-dependencies.jar
+java -jar target/vitalfit-1.0-SNAPSHOT-jar-with-dependencies.jar
 ```
 
 Launch the JAR from a folder that contains the `data/` directory (for example the repository root),

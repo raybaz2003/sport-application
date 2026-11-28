@@ -1,13 +1,13 @@
 {
   "id": "2024-04-29_17-59-15",
-  "name": "Planche",
-  "description": "Commencez en position de planche, les avant-bras sur le sol et les coudes alignés sous les épaules. Vos pieds doivent être écartés à la largeur des hanches. Votre corps doit former une ligne droite de la tête aux talons. Contractez vos abdominaux et maintenez cette position aussi longtemps que possible. Assurez-vous de garder votre dos droit et de ne pas laisser vos hanches s’affaisser.",
+  "name": "Plank",
+  "description": "Start in a plank position with your forearms on the floor and your elbows under your shoulders. Keep your feet hip-width apart. Your body should form a straight line from head to heels. Contract your abs and hold this position as long as possible. Keep your back straight and do not let your hips sag.",
   "difficulty": 4,
   "muscles": [
-    "Fessiers",
+    "Glutes",
     "Quadriceps",
-    "Deltoïdes",
-    "Pectoraux"
+    "Deltoids",
+    "Pectorals"
   ],
   "category": "",
   "exerciseType": "DURATION"

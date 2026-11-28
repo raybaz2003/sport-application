@@ -1,13 +1,13 @@
 {
   "id": "2024-04-29_17-51-13",
-  "name": "Pompes sautées",
-  "description": "Commencez en position de planche, les mains légèrement plus larges que les épaules, les pieds écartés à une distance confortable. Votre corps doit former une ligne droite de la tête aux talons. En gardant le corps droit, pliez les coudes pour abaisser votre corps vers le sol. Essayez de descendre jusqu’à ce que votre poitrine touche presque le sol. Poussez votre corps vers le haut avec assez de force pour que vos mains décollent du sol. Vous pouvez même claquer des mains en l’air si vous le pouvez. Atterrissez doucement en pliant les coudes et revenez à la position de départ.",
+  "name": "Plyometric push-ups",
+  "description": "Start in a plank position with your hands slightly wider than your shoulders and your feet a comfortable distance apart. Your body should form a straight line from head to heels. Keeping your body straight, bend your elbows to lower your body towards the floor. Go down until your chest almost touches the floor. Push up with enough force for your hands to leave the floor. You can even clap in the air if you can. Land softly by bending your elbows and return to the starting position.",
   "difficulty": 5,
   "muscles": [
-    "Pectoraux",
-    "Deltoïdes",
+    "Pectorals",
+    "Deltoids",
     "Triceps"
   ],
-  "category": "Pompes",
+  "category": "Push-ups",
   "exerciseType": "REPETITIONS"
 }

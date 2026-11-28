@@ -6,9 +6,9 @@ package ulb.models.forms.common;
  */
 public enum NameLabel {
     // Represents an exercise form
-    EXERCISE("exercises", "Vos exercices"),
+    EXERCISE("exercises", "Your exercises"),
     // Represents a program form
-    PROGRAM("programs", "Vos programmes");
+    PROGRAM("programs", "Your programs");
 
     // The id of the form, also used as the folder name
     private final String id;

@@ -1,11 +1,11 @@
 {
   "id": "2024-04-29_18-03-50",
-  "name": "Abdos pieds levés",
-  "description": "Allongez-vous sur le dos, les jambes levées et les genoux légèrement pliés. Placez vos mains derrière votre tête. Contractez vos muscles abdominaux et soulevez votre haut du corps vers vos genoux. Assurez-vous de ne pas tirer sur votre cou avec vos mains. Abaissez lentement votre haut du corps vers le sol.",
+  "name": "Raised-leg crunches",
+  "description": "Lie on your back with your legs raised and your knees slightly bent. Place your hands behind your head. Contract your abdominal muscles and lift your upper body towards your knees. Do not pull on your neck with your hands. Slowly lower your upper body back to the floor.",
   "difficulty": 4,
   "muscles": [
-    "Abdominaux"
+    "Abdominals"
   ],
-  "category": "Abdos",
+  "category": "Crunches",
   "exerciseType": "REPETITIONS"
 }

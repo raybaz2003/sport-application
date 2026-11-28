@@ -69,7 +69,7 @@
         </rowConstraints>
         <Button fx:id="createFormButton" minHeight="67.0" minWidth="135.0" mnemonicParsing="false"
                 onAction="#createForm" prefHeight="67.0" prefWidth="135.0" styleClass="large-font-size"
-                stylesheets="@main.css" text="Ajouter" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+                stylesheets="@main.css" text="Add" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
             <GridPane.margin>
                 <Insets left="148.0"/>
             </GridPane.margin>
