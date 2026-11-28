@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:id="borderPane" prefHeight="1080.0" prefWidth="1920.0"
+            stylesheets="@../main.css" xmlns="http://javafx.com/javafx/21"
+            fx:controller="ulb.views.specific.trainingview.TrainingViewController">
+    <center>
+        <AnchorPane>
+            <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" AnchorPane.bottomAnchor="20.0"
+                  AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="0.0">
+                <GridPane maxWidth="1.7976931348623157E308" prefHeight="416.0" prefWidth="1720.0">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" percentWidth="50.0" prefWidth="100.0"/>
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" percentWidth="50.0" prefWidth="100.0"/>
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints fillHeight="false"/>
+                        <RowConstraints maxHeight="1.7976931348623157E308" valignment="BOTTOM" vgrow="ALWAYS"/>
+                        <RowConstraints fillHeight="false"/>
+                        <RowConstraints fillHeight="false"/>
+                        <RowConstraints fillHeight="false"/>
+                        <RowConstraints fillHeight="false"/>
+                    </rowConstraints>
+                    <AnchorPane GridPane.columnSpan="2">
+                        <Label fx:id="ongoingExerciseNameLabel" alignment="CENTER" styleClass="huge-font-size"
+                               wrapText="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+                               AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane maxHeight="1.7976931348623157E308" prefHeight="400.0" GridPane.columnSpan="2"
+                                GridPane.rowIndex="1" GridPane.vgrow="ALWAYS">
+                        <Label fx:id="ongoingExerciseDescriptionLabel" alignment="CENTER"
+                               maxHeight="1.7976931348623157E308" styleClass="desc-font-size" wrapText="true"
+                               AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"
+                               AnchorPane.topAnchor="0.0"/>
+                        <padding>
+                            <Insets left="20.0" right="20.0"/>
+                        </padding>
+                    </AnchorPane>
+                    <AnchorPane prefHeight="200.0" prefWidth="200.0" GridPane.rowIndex="2">
+                        <Label alignment="CENTER_RIGHT" styleClass="large-font-size" text="Instructions"
+                               AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="50.0"
+                               AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                        <Label fx:id="ongoingExerciseInstructionsLabel" styleClass="large-font-size"
+                               AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="0.0"
+                               AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane prefHeight="200.0" prefWidth="200.0" GridPane.rowIndex="3">
+                        <Label alignment="CENTER_RIGHT" styleClass="large-font-size"
+                               text="Temps de repos entre les séries" AnchorPane.bottomAnchor="0.0"
+                               AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                        <Label fx:id="ongoingExerciseRestingTimeLabel" prefHeight="48.0" prefWidth="416.0"
+                               styleClass="large-font-size" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="50.0"
+                               AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane prefHeight="200.0" prefWidth="200.0" GridPane.rowIndex="4">
+                        <Label alignment="CENTER_RIGHT" layoutX="624.0" layoutY="8.0" styleClass="large-font-size"
+                               text="Séries restantes" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+                               AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                        <Label fx:id="numberOfRemainingSeriesLabel" layoutX="21.0" layoutY="8.0" prefHeight="31.0"
+                               prefWidth="585.0" styleClass="large-font-size" AnchorPane.bottomAnchor="0.0"
+                               AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane layoutX="870.0" layoutY="154.0" prefHeight="200.0" prefWidth="200.0"
+                                styleClass="large-font-size" GridPane.rowIndex="5">
+                        <Label fx:id="ongoingExerciseTimeLabel" alignment="CENTER_RIGHT" styleClass="large-font-size"
+                               text="Temps restant" visible="false" AnchorPane.bottomAnchor="0.0"
+                               AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane layoutX="10.0" layoutY="202.0" prefHeight="200.0" prefWidth="860.0"
+                                GridPane.columnIndex="1" GridPane.rowIndex="5">
+                        <Label fx:id="ongoingExerciseRemainingTimeLabel" layoutX="51.0" prefHeight="58.0"
+                               prefWidth="348.0" styleClass="large-font-size" AnchorPane.bottomAnchor="0.0"
+                               AnchorPane.leftAnchor="50.0" AnchorPane.topAnchor="0.0"/>
+                        <Button fx:id="startDurationExerciseButton" layoutX="451.0" mnemonicParsing="false"
+                                onAction="#onStartTimerForDurationExerciseClick" styleClass="normal-font-size"
+                                text="Démarrer la série" visible="false" AnchorPane.leftAnchor="50.0"/>
+                    </AnchorPane>
+                </GridPane>
+                <GridPane maxWidth="1.7976931348623157E308" vgap="20.0">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0"/>
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                    </rowConstraints>
+                    <AnchorPane styleClass="large-font-size">
+                        <Label fx:id="breakTimerInfoLabel" alignment="CENTER" prefHeight="31.0" prefWidth="1724.0"
+                               styleClass="large-font-size" text="Prochaine série dans" visible="false"
+                               AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"
+                               AnchorPane.topAnchor="0.0"/>
+                    </AnchorPane>
+                    <AnchorPane GridPane.rowIndex="1">
+                        <Label fx:id="breakTimerLabel" alignment="CENTER" prefHeight="31.0" prefWidth="1735.0"
+                               styleClass="large-font-size" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+                               AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0"/>
+                        <GridPane.margin>
+                            <Insets/>
+                        </GridPane.margin>
+                    </AnchorPane>
+                    <VBox.margin>
+                        <Insets/>
+                    </VBox.margin>
+                    <padding>
+                        <Insets bottom="20.0" top="20.0"/>
+                    </padding>
+                </GridPane>
+                <AnchorPane maxWidth="1.7976931348623157E308">
+                    <VBox.margin>
+                        <Insets bottom="80.0"/>
+                    </VBox.margin>
+                    <StackPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+                               AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                        <Button fx:id="startExerciseBreakButton" alignment="CENTER" maxHeight="-Infinity"
+                                maxWidth="-Infinity" mnemonicParsing="false"
+                                onAction="#onStartExerciseBreakClick" prefHeight="35.0" prefWidth="400.0"
+                                styleClass="large-font-size" text="J'ai fini ma série !" visible="false"/>
+                    </StackPane>
+                </AnchorPane>
+                <GridPane maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" percentWidth="25.0"/>
+                        <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" percentWidth="25.0"/>
+                        <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" percentWidth="25.0"/>
+                        <ColumnConstraints hgrow="SOMETIMES" percentWidth="25.0"/>
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints maxHeight="1.7976931348623157E308" vgrow="ALWAYS"/>
+                        <RowConstraints fillHeight="false" vgrow="SOMETIMES"/>
+                        <RowConstraints fillHeight="false"/>
+                    </rowConstraints>
+                    <VBox.margin>
+                        <Insets left="20.0" right="20.0"/>
+                    </VBox.margin>
+                    <padding>
+                        <Insets right="20.0"/>
+                    </padding>
+                    <HBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308"
+                          spacing="20.0" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.hgrow="ALWAYS"
+                          GridPane.rowIndex="2">
+                        <padding>
+                            <Insets left="20.0" right="20.0"/>
+                        </padding>
+                        <GridPane.margin>
+                            <Insets right="30.0"/>
+                        </GridPane.margin>
+                        <Label fx:id="trainingProgressLabel" alignment="CENTER_RIGHT" maxHeight="1.7976931348623157E308"
+                               styleClass="large-font-size"/>
+                        <ProgressBar fx:id="trainingProgressBar" maxHeight="30.0" maxWidth="500.0" prefWidth="400.0"
+                                     progress="0.0" HBox.hgrow="NEVER"/>
+                    </HBox>
+                    <Label fx:id="nextExerciseLabel" alignment="CENTER_RIGHT" maxWidth="1.7976931348623157E308"
+                           prefWidth="400.0" styleClass="normal-font-size" GridPane.columnIndex="3" GridPane.rowIndex="1">
+                        <padding>
+                            <Insets right="5.0"/>
+                        </padding>
+                    </Label>
+                    <Button fx:id="nextExerciseButton" alignment="CENTER" maxHeight="1.7976931348623157E308"
+                            maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onNextExerciseButtonClick"
+                            styleClass="large-font-size" textAlignment="CENTER" GridPane.columnIndex="3"
+                            GridPane.rowIndex="2"/>
+                </GridPane>
+            </VBox>
+         <BorderPane.margin>
+            <Insets top="20.0" />
+         </BorderPane.margin>
+        </AnchorPane>
+    </center>
+</BorderPane>

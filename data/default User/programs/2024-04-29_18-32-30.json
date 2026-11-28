@@ -1,0 +1,62 @@
+{
+  "id": "2024-04-29_18-32-30",
+  "name": "Endurance et Cardio",
+  "description": "Ce programme est conçu pour améliorer l'endurance cardiovasculaire et musculaire avec un mix de cardio et de renforcement.",
+  "difficulty": 3,
+  "exercises": [
+    {
+      "exerciseId": "2024-04-29_18-15-48",
+      "pauseTime": 0,
+      "typeSpecificParameter": 4500,
+      "series": 1
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_18-13-10",
+      "pauseTime": 0,
+      "typeSpecificParameter": 900,
+      "series": 1
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_17-55-46",
+      "pauseTime": 20,
+      "typeSpecificParameter": 20,
+      "series": 4
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_18-03-50",
+      "pauseTime": 20,
+      "typeSpecificParameter": 15,
+      "series": 3
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_18-05-05",
+      "pauseTime": 15,
+      "typeSpecificParameter": 45,
+      "series": 6
+    }
+  ]
+}

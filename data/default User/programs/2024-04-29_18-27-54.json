@@ -1,0 +1,62 @@
+{
+  "id": "2024-04-29_18-27-54",
+  "name": "Force et Puissance",
+  "description": "Ce programme est axé sur l'augmentation de la force et la puissance musculaire à travers des exercices de haute intensité.",
+  "difficulty": 5,
+  "exercises": [
+    {
+      "exerciseId": "2024-04-29_17-48-18",
+      "pauseTime": 30,
+      "typeSpecificParameter": 15,
+      "series": 4
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_17-51-13",
+      "pauseTime": 45,
+      "typeSpecificParameter": 12,
+      "series": 3
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_17-52-44",
+      "pauseTime": 30,
+      "typeSpecificParameter": 10,
+      "series": 4
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_18-20-17",
+      "pauseTime": 30,
+      "typeSpecificParameter": 45,
+      "series": 3
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_17-59-15",
+      "pauseTime": 30,
+      "typeSpecificParameter": 60,
+      "series": 3
+    }
+  ]
+}

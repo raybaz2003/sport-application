@@ -1,0 +1,18 @@
+/**
+ * This package contains the exception classes related to form operations in the database for the application.
+ * <p>
+ * These exceptions are used to handle and report errors that occur during the execution of form-related database operations.
+ * Each exception class corresponds to a specific type of error that can occur.
+ * <p>
+ * The following exceptions are included in this package:
+ * <p>
+ * - {@link ulb.models.exceptions.database.forms.FormNotFoundException} - Thrown when a form is not found in the database.
+ * - {@link ulb.models.exceptions.database.forms.FormReadException} - Thrown when an error occurs while reading a form from the database.
+ * - {@link ulb.models.exceptions.database.forms.FormSaveException} - Thrown when an error occurs while saving a form to the database.
+ * <p>
+ * Each exception class extends the {@link ulb.models.exceptions.database.DatabaseAccessException} class, and provides constructors for creating a new instance of the exception with a specific error message and an optional cause.
+ *
+ * @see ulb.models for the model classes used in the application.
+ * @see ulb.controllers for the controller classes used in the application.
+ */
+package ulb.models.exceptions.database.forms;

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:id="mainViewBorderPane" minHeight="600.0" prefHeight="1080.0" prefWidth="1920.0"
+            stylesheets="@main.css" xmlns="http://javafx.com/javafx/21"
+            fx:controller="ulb.views.specific.sidebar.SidebarViewController">
+   <left>
+       <VBox fx:id="tabVBox" BorderPane.alignment="CENTER">
+           <ImageView fitHeight="180.0" fitWidth="180.0">
+               <Image url="@img/logoVitalFitSilver.png"/>
+               <VBox.margin>
+                   <Insets/>
+               </VBox.margin>
+           </ImageView>
+           <HBox fx:id="exerciseMenu" maxWidth="1.7976931348623157E308" prefWidth="180.0" VBox.vgrow="NEVER">
+               <padding>
+                   <Insets left="10.0"/>
+               </padding>
+               <VBox.margin>
+                   <Insets bottom="10.0" top="10.0"/>
+               </VBox.margin>
+               <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true" scaleX="0.7"
+                          scaleY="0.7" HBox.hgrow="NEVER">
+                   <HBox.margin>
+                       <Insets/>
+                   </HBox.margin>
+                   <Image url="@img/exerciseIcon.png"/>
+               </ImageView>
+               <Button mnemonicParsing="false" onAction="#goToExercisesView" prefHeight="50.0" prefWidth="160.0"
+                       text="Exercices">
+                   <styleClass>
+                       <String fx:value="SidebarButton"/>
+                       <String fx:value="normal-font-size"/>
+                   </styleClass>
+               </Button>
+           </HBox>
+           <HBox fx:id="programMenu" maxWidth="1.7976931348623157E308" prefWidth="180.0">
+               <padding>
+                   <Insets left="10.0"/>
+               </padding>
+               <VBox.margin>
+                   <Insets bottom="10.0"/>
+               </VBox.margin>
+               <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true" scaleX="0.7"
+                          scaleY="0.7">
+                   <Image url="@img/programIcon.png"/>
+               </ImageView>
+               <Button mnemonicParsing="false" onAction="#goToProgramsView" prefHeight="50.0" prefWidth="160.0"
+                       text="Programmes">
+                   <styleClass>
+                       <String fx:value="SidebarButton"/>
+                       <String fx:value="normal-font-size"/>
+                   </styleClass>
+               </Button>
+           </HBox>
+           <HBox fx:id="exitMenu" maxWidth="1.7976931348623157E308" prefWidth="180.0">
+               <padding>
+                   <Insets left="10.0"/>
+               </padding>
+               <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" scaleX="0.7" scaleY="0.7"
+                          HBox.hgrow="NEVER">
+                   <HBox.margin>
+                       <Insets/>
+                   </HBox.margin>
+                   <Image url="@img/exit.png"/>
+               </ImageView>
+               <Button mnemonicParsing="false" onAction="#exitProgram" prefHeight="50.0" prefWidth="160.0"
+                       text="Quitter">
+                   <HBox.margin>
+                       <Insets/>
+                   </HBox.margin>
+                   <styleClass>
+                       <String fx:value="SidebarButton"/>
+                       <String fx:value="normal-font-size"/>
+                   </styleClass>
+               </Button>
+           </HBox>
+           <BorderPane.margin>
+               <Insets/>
+           </BorderPane.margin>
+           <padding>
+               <Insets left="5.0" right="10.0"/>
+           </padding>
+       </VBox>
+   </left>
+   <center>
+
+       <AnchorPane fx:id="mainViewAnchorPane" BorderPane.alignment="CENTER">
+           <HBox prefHeight="100.0" prefWidth="200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="50.0"
+                 AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="50.0">
+               <VBox prefWidth="1000.0" spacing="20.0" stylesheets="@main.css">
+                   <Label prefHeight="31.0" prefWidth="1000.0" styleClass="very-huge-font-size" stylesheets="@main.css"
+                          text="Bienvenue"/>
+                   <Label styleClass="large-font-size"
+                          text="VitalFit vous donne les outils nécessaires afin de créer des séances d'entraînement uniques qui vous propulseront vers votre plein potentiel."
+                          wrapText="true"/>
+                   <Label styleClass="large-font-size"
+                          text="Naviguez d'abord dans les menus Exercices et Programmes pour commencer !"
+                          wrapText="true"/>
+               </VBox>
+               <VBox HBox.hgrow="ALWAYS"/>
+           </HBox>
+
+
+       </AnchorPane>
+   </center>
+    <top>
+        <AnchorPane prefHeight="5.0" prefWidth="200.0" BorderPane.alignment="CENTER"/>
+    </top>
+    <right>
+        <AnchorPane prefHeight="200.0" prefWidth="20.0" BorderPane.alignment="CENTER" />
+    </right>
+    <bottom>
+        <AnchorPane prefHeight="0.0" prefWidth="200.0" BorderPane.alignment="CENTER"/>
+    </bottom>
+</BorderPane>

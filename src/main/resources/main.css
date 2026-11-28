@@ -1,0 +1,435 @@
+.root {
+
+    -primary-color: #0d151d; /* bleu foncé */
+    -secondary-color: #283037; /* gris pale */
+
+    -button-color: #253b52; /* rouge */
+    -button-color-hover: #273c52;
+    -button-color-clicked: #355475; /* rouge foncé */
+    -button-color-text: #ffffff; /* blanc */
+
+    -button2-color: #cad8e7;
+    -button2-color-hover: #86a6c8;
+    -button2-color-clicked: #82a5c9;
+    -button2-color-text: #000000; /* blanc */
+
+    -text-color: #ffffff; /* blanc */
+    -suggestion-color: gray; /* blanc */
+    -border-color: #e5e5e5; /* gris pale */
+
+    -list-color: #162736; /* bleu pale */
+    -list-color-hover: #131e2a; /* bleu pale */
+
+    -sidebar-button: #162736 /* bleu foncé */;
+
+    -fx-font-family: "Circular Std Medium";
+    -fx-background-color: -primary-color;
+    -fx-text-fill: -text-color;
+}
+
+.small-font-size {
+    -fx-font-size: 14px;
+}
+
+.normal-font-size {
+    -fx-font-size: 16px;
+}
+
+.desc-font-size {
+    -fx-font-size: 20px;
+}
+
+.large-font-size {
+    -fx-font-size: 24px;
+}
+
+.very-large-font-size {
+    -fx-font-size: 36px;
+}
+
+.huge-font-size {
+    -fx-font-size: 60px;
+}
+
+.very-huge-font-size {
+    -fx-font-size: 96px;
+}
+
+.small-font-size, .normal-font-size, .desc-font-size, .large-font-size, .very-large-font-size, .huge-font-size, .very-huge-font-size {
+    -fx-text-fill: -text-color;
+}
+
+.SidebarButton {
+    -fx-background-color: transparent;
+    -fx-text-fill: -button-color-text;
+    -fx-alignment: center_left;
+    -fx-padding: 0 0 0 10;
+}
+
+
+#tabVBox {
+    -fx-background-color: -primary-color;
+}
+
+#mainViewBorderPane {
+    -fx-background-color: -primary-color;
+}
+
+#programMenu, #exerciseMenu, #exitMenu {
+    -fx-background-color: transparent;
+
+    -fx-background-radius: 10px;
+}
+
+#programMenu:hover, #exerciseMenu:hover, #exitMenu:hover {
+    -fx-background-color: -sidebar-button;
+}
+
+#param1Label, #param2Label, #param3Label {
+    -fx-font-size: 14px;
+}
+
+#createFormButton, #startProgramButton, #startButton, #launchExerciseButton, #nextExerciseButton, #trainingEndButton{
+    -fx-text-fill: -button-color-text;
+    -fx-background-color: -button-color;
+    -fx-background-radius: 10px;
+}
+
+#submitButton, .start-program-button, #modifyProgramButton {
+    -fx-background-color: -button-color;
+    -fx-background-radius: 10px;
+
+    -fx-layout-x: 50%;
+    -fx-layout-y: 50%;
+    -fx-alignment: CENTER;
+}
+
+#createFormButton:hover, #submitButton:hover, .start-program-button:hover, #startButton:hover, #modifyProgramButton:hover {
+    -fx-background-color: -button-color;
+
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+
+#createFormButton:hover, #startProgramButton:hover, #submitButton:hover, #muscleButton:hover, #startButton:hover {
+    -fx-background-color: -button-color-hover;
+}
+
+#createFormButton:pressed, #startProgramButton:pressed, #submitButton:pressed, #muscleButton:pressed, #startButton:pressed {
+    -fx-background-color: -button-color-clicked;
+}
+
+#mainViewAnchorPane {
+    -fx-background-color: -primary-color;
+
+    -fx-background-radius: 35px;
+}
+
+
+#exerciseViewGridPane {
+    -fx-background-color: -border-color;
+
+    -fx-background-radius: 35px;
+}
+
+#createExerciseFormAnchorPane {
+    -fx-background-color: -primary-color;
+
+    -fx-background-radius: 0 35 35 0;
+}
+
+#formAnchorPane, #createExerciseFormAnchorPane2, #programsPreviewAnchorPane {
+    -fx-background-color: -primary-color;
+
+    -fx-background-radius: 20px;
+}
+
+#muscleButton {
+    -fx-background-color: -button2-color;
+    -fx-text-fill: -button2-color-text;
+}
+
+#muscleButton:hover {
+    -fx-background-color: -button2-color-clicked;
+}
+
+
+.muscle-choice-button, .exercise-item-in-program-form {
+    -fx-padding: 0 0 0 5;
+    -fx-text-fill: -button2-color-text;
+
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.muscle-choice-button-unselected, .exercise-item-in-program-form {
+    -fx-background-color: -button2-color;
+    -fx-border-color: -button2-color;
+}
+
+.muscle-choice-button-selected {
+    -fx-background-color: -button2-color-clicked;
+    -fx-border-color: -button2-color-clicked;
+}
+
+.muscle-choice-button:hover, .muscle-choice-button-selected:hover {
+    -fx-background-color: -button2-color-hover;
+    -fx-border-color: -button2-color-hover;
+}
+
+.muscle-choice-button:pressed {
+    -fx-background-color: -button2-color-clicked;
+}
+
+
+.muscle-choice-button:disabled, .exercise-item-in-program-form:disabled {
+    -fx-opacity: 1;
+}
+
+.exercise-item-in-program-form {
+    -fx-alignment: center_left;
+}
+
+#submitButton {
+    -fx-text-fill: -button-color-text;
+    -fx-background-color: -button-color;
+
+    -fx-font-size: 24px;
+    -fx-background-radius: 10px;
+}
+
+#submitButton:hover {
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+#submitButton:hover {
+    -fx-background-color: -button-color-hover;
+}
+
+#submitButton:pressed {
+    -fx-background-color: -button-color-clicked;
+}
+
+#registerDetailsButton {
+    -fx-text-fill: -button-color-text;
+    -fx-background-color: -button-color;
+
+    -fx-font-size: 14px;
+    -fx-background-radius: 10px;
+}
+
+#clearExerciseButton {
+    -fx-text-fill: -button-color-text;
+    -fx-background-color: -button-color;
+
+    -fx-font-size: 14px;
+    -fx-background-radius: 10px;
+}
+
+#selectedExerciseLabel {
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+}
+
+#exerciseTypeLabel {
+     -fx-font-size: 14px;
+}
+
+#pauseLabel {
+    -fx-font-size: 14px;
+}
+
+#seriesLabel{
+    -fx-font-size: 14px;
+}
+
+#specificParameterTextField {
+    -fx-text-fill: -text-color;
+
+    -fx-pref-width: 60px;
+    -fx-font-size: 12px;
+}
+
+#seriesTextField, #pauseTextField {
+    -fx-text-fill: -text-color;
+
+    -fx-pref-width: 60px;
+    -fx-font-size: 12px;
+}
+
+
+#programFormUnitLabel {
+    -fx-font-size: 16px;
+    -fx-alignment: center;
+}
+
+.text-field {
+    -fx-background-color: -secondary-color;
+    -fx-text-fill: -text-color;
+
+    -fx-pref-width: 10px;
+    -fx-font-size: 20px;
+}
+
+.text-area, .text-area .content {
+    -fx-background-color: -secondary-color;
+    -fx-text-fill: -text-color;
+}
+
+.text-area {
+    -fx-border-color: transparent;
+}
+
+.text-flow {
+    -fx-background-color: transparent;
+    -fx-text-fill: -text-color;
+}
+
+.text-flow Text {
+    -fx-fill: -text-color;
+}
+
+
+.scroll-pane { /* Utilisée pour le textArea */
+    -fx-background: transparent;
+    -fx-border-style: none;
+}
+
+/* Style pour la barre de défilement */
+.scroll-bar:vertical .thumb {
+    -fx-background-color: -suggestion-color; /* couleur du pouce de la barre de défilement */
+    -fx-min-height: 10px;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .increment-button, .scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-pref-height: 0px;
+    -fx-pref-width: 0px;
+    -fx-opacity: 0;
+}
+
+.form-field {
+    -fx-pref-height: 20px;
+    -fx-pref-width: 10em;
+}
+
+#exerciseTitleInProgramForm {
+    -fx-font-size: 16px;
+}
+
+.radio-button .radio .dot {
+    -fx-opacity: 0; /* Rend la marque totalement transparente */
+}
+
+.radio-button .radio {
+    -fx-background-color: -button-color-text; /* Couleur de fond du cercle lorsqu'il n'est pas sélectionné */
+    -fx-background-radius: 50%; /* Rend le fond parfaitement rond */
+}
+
+.radio-button:selected .radio {
+    -fx-background-color: -button2-color-hover; /* Couleur de fond du cercle lorsqu'il est sélectionné */
+    -fx-background-radius: 50%; /* Garde le fond rond */
+}
+
+.radio-button .radio, .radio-button:selected .radio {
+    -fx-background-insets: 0;
+    -fx-padding: 5; /* Ajustez la taille du cercle */
+}
+
+#nextExerciseButton, #launchExerciseButton, #trainingEndButton {
+    -fx-fill: content;
+}
+
+#nextExerciseButton:hover, #launchExerciseButton:hover, #trainingEndButton:hover {
+    -fx-background-color: -button-color-hover;
+}
+
+#nextExerciseButton:pressed, #launchExerciseButton:pressed, #trainingEndButton:pressed {
+    -fx-background-color: -button-color-clicked;
+}
+
+
+#startExerciseBreakButton {
+    -fx-background-color: -button-color;
+    -fx-background-radius: 10px;
+}
+
+#startDurationExerciseButton {
+    -fx-background-color: -button-color;
+    -fx-background-radius: 10px;
+}
+
+#startExerciseBreakButton:hover, #startDurationExerciseButton:hover {
+    -fx-background-color: -button-color-hover;
+}
+
+#startExerciseBreakButton:pressed, #startDurationExerciseButton:pressed {
+    -fx-background-color: -button-color-clicked;
+}
+
+#pauseButton{
+    -fx-text-fill: -button-color-text;
+    -fx-background-color: -button-color;
+
+    -fx-font-size: 16px;
+    -fx-background-radius: 10px;
+}
+
+#exerciseList {
+    -fx-background-radius: 20 20 20 20;
+    -fx-border-radius: 20 20 20 20;
+    -fx-padding: 10px;
+}
+#categoryTextField {
+    -fx-background-color: transparent;
+
+}
+
+
+.exerciseVariantInProgramButton {
+    -fx-alignment: center-left;
+    -fx-padding: 5 0 5 45;
+}
+
+#errorFormLabel {
+    -fx-text-fill: red;
+}
+
+#suggestionTextField {
+    -fx-text-fill: -suggestion-color;
+}
+
+#vboxExerciseForm {
+    -fx-background-radius: 20px;
+    -fx-background-color: -list-color;
+}
+
+#trainingProgressBar {
+    -fx-pref-height: 20px;
+    -fx-background-insets: 0px;
+    -fx-padding: 1px;
+    -fx-accent: -button2-color-clicked;
+}
+
+#trainingProgressBar > .track {
+    -fx-background-color: -list-color;
+}
+
+#ongoingExerciseDescriptionLabel {
+    -fx-text-alignment: center;
+}
+
+#trainingDescriptionLabel {
+    -fx-text-alignment: center;
+}

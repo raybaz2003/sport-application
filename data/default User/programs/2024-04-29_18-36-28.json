@@ -1,0 +1,62 @@
+{
+  "id": "2024-04-29_18-36-28",
+  "name": "Equilibre et Core",
+  "description": "Ce programme met l'accent sur le renforcement du core et l'amélioration de l'équilibre corporel.",
+  "difficulty": 4,
+  "exercises": [
+    {
+      "exerciseId": "2024-04-29_17-59-15",
+      "pauseTime": 30,
+      "typeSpecificParameter": 75,
+      "series": 4
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_18-17-50",
+      "pauseTime": 30,
+      "typeSpecificParameter": 60,
+      "series": 4
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_18-03-50",
+      "pauseTime": 25,
+      "typeSpecificParameter": 18,
+      "series": 4
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_18-05-05",
+      "pauseTime": 20,
+      "typeSpecificParameter": 60,
+      "series": 6
+    },
+    {
+      "exerciseId": "0",
+      "pauseTime": 0,
+      "typeSpecificParameter": 60,
+      "series": 1
+    },
+    {
+      "exerciseId": "2024-04-29_17-52-44",
+      "pauseTime": 35,
+      "typeSpecificParameter": 12,
+      "series": 3
+    }
+  ]
+}

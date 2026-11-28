@@ -1,0 +1,43 @@
+.scroll-bar {
+    -fx-opacity: 1;
+}
+
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-background-radius: 5
+}
+
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #77776d; /* scrollbar thumb color */
+}
+
+.scroll-pane .scroll-bar:vertical .increment-button,
+.scroll-pane .scroll-bar:vertical .decrement-button {
+    -fx-padding: 2;
+    -fx-background-color: transparent;
+    -fx-opacity: 0;
+}
+
+
+.list-button {
+    -fx-background-color: transparent;
+    -fx-alignment: center-left;
+    -fx-pref-height: 30px;
+    -fx-background-radius: 10px;
+}
+
+.exercise-variant-button {
+    -fx-padding: 0 0 0 45;
+}
+
+.list-button:hover, .list-button:focused {
+    -fx-background-color: -list-color-hover;
+}
+
+#scrollPane, #exerciseListScrollPane {
+    -fx-background: transparent;
+    -fx-background-color: -list-color;
+    -fx-border-style: none;
+
+    -fx-background-radius: 20px;
+}

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<?import javafx.scene.layout.VBox?>
+<GridPane id="windowViewGridPane" maxHeight="-Infinity" maxWidth="-Infinity" stylesheets="@main.css"
+          xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/21"
+          fx:controller="ulb.views.specific.entrylist.EntryListViewController">
+    <columnConstraints>
+        <ColumnConstraints fillWidth="false" hgrow="SOMETIMES" maxWidth="-Infinity" minWidth="-Infinity"
+                           prefWidth="300.0"/>
+        <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308"/>
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints maxHeight="-Infinity" prefHeight="50.0" vgrow="SOMETIMES"/>
+        <RowConstraints maxHeight="1.7976931348623157E308" minHeight="300.0" prefHeight="300.0" vgrow="ALWAYS"/>
+        <RowConstraints maxHeight="-Infinity" prefHeight="100.0" vgrow="SOMETIMES"/>
+        <RowConstraints/>
+    </rowConstraints>
+    <Label fx:id="scopeTitle" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minWidth="-Infinity"
+           prefHeight="75.0" prefWidth="250.0" styleClass="large-font-size" GridPane.halignment="LEFT">
+        <GridPane.margin>
+            <Insets left="20.0"/>
+        </GridPane.margin>
+    </Label>
+    <GridPane maxHeight="1.7976931348623157E308" GridPane.rowIndex="1" GridPane.vgrow="ALWAYS">
+        <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0"/>
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints maxHeight="1.7976931348623157E308" vgrow="SOMETIMES"/>
+        </rowConstraints>
+        <padding>
+            <Insets left="5.0" right="5.0"/>
+        </padding>
+        <AnchorPane fx:id="savedDataAnchorPane" maxWidth="1.7976931348623157E308" GridPane.halignment="CENTER">
+            <ScrollPane fx:id="scrollPane" fitToHeight="true" fitToWidth="true" stylesheets="@ListView.css"
+                        AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"
+                        AnchorPane.topAnchor="0.0">
+                <AnchorPane id="savedDataAnchorPane" prefWidth="300.0" maxWidth="-Infinity">
+                    <VBox fx:id="entryListVBox" maxHeight="1.7976931348623157E308" minWidth="150.0"
+                          AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0"
+                          AnchorPane.topAnchor="10.0">
+                    </VBox>
+                </AnchorPane>
+            </ScrollPane>
+        </AnchorPane>
+    </GridPane>
+    <AnchorPane id="rightAnchorPane" stylesheets="@main.css" GridPane.columnIndex="1" GridPane.rowIndex="1"
+                GridPane.rowSpan="3">
+        <AnchorPane fx:id="formAnchorPane" layoutX="14.0" layoutY="14.0" maxWidth="1.7976931348623157E308"
+                    AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="20.0"
+                    AnchorPane.topAnchor="0.0"/>
+    </AnchorPane>
+    <GridPane id="buttonGridPane" prefHeight="100.0" prefWidth="345.0" GridPane.rowIndex="2">
+        <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0"/>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0"/>
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+        </rowConstraints>
+        <Button fx:id="createFormButton" minHeight="67.0" minWidth="135.0" mnemonicParsing="false"
+                onAction="#createForm" prefHeight="67.0" prefWidth="135.0" styleClass="large-font-size"
+                stylesheets="@main.css" text="Ajouter" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+            <GridPane.margin>
+                <Insets left="148.0"/>
+            </GridPane.margin>
+        </Button>
+    </GridPane>
+</GridPane>

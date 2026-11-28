@@ -1,0 +1,15 @@
+{
+  "id": "2024-04-29_18-15-48",
+  "name": "Course à pied",
+  "description": "Tenez-vous droit avec vos pieds écartés à la largeur des hanches. Vos bras doivent être détendus à vos côtés. Commencez à courir en déplaçant un pied devant l’autre à un rythme rapide. Vos bras doivent se balancer naturellement avec chaque pas.",
+  "difficulty": 2,
+  "muscles": [
+    "Coeur",
+    "Ischio-jambiers",
+    "Quadriceps",
+    "Mollets",
+    "Fessiers"
+  ],
+  "category": "",
+  "exerciseType": "DISTANCE"
+}
