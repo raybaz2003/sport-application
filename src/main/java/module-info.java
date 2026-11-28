@@ -1,4 +1,4 @@
-module infof307 {
+module vitalfit {
     requires javafx.fxml;
     requires javafx.controls;
     requires org.controlsfx.controls;
@@ -29,7 +29,6 @@ module infof307 {
     exports ulb.controllers.factories;
     exports ulb.controllers.factories.forms.exercises;
     exports ulb.controllers.factories.forms.programs;
-    opens ulb.controllers.factories.forms;
     opens ulb.controllers.specific.forms;
     exports ulb.controllers.specific.forms;
     opens ulb.controllers.factories.forms.exercises;
@@ -43,14 +42,12 @@ module infof307 {
     exports ulb.controllers.specific;
     opens ulb.controllers.specific;
     opens ulb.models.repositories.json to com.fasterxml.jackson.databind;
-    opens ulb.models.forms to com.fasterxml.jackson.databind;
     exports ulb.models.forms.exercises;
     opens ulb.models.forms.exercises to com.fasterxml.jackson.databind;
     exports ulb.models.forms.programs;
     opens ulb.models.forms.programs to com.fasterxml.jackson.databind;
     exports ulb.models.forms.common;
     opens ulb.models.forms.common to com.fasterxml.jackson.databind;
-    opens ulb.views.forms.programs to javafx.fxml;
     exports ulb.views.forms.programs.viewcontrollers;
     opens ulb.views.forms.programs.viewcontrollers to javafx.fxml;
     exports ulb.views.forms.programs.customcomponents.exerciseselection;
@@ -62,9 +59,7 @@ module infof307 {
     exports ulb.views.forms.programs.customcomponents.exerciseselection.components;
     exports ulb.views.forms.programs.listeners;
     opens ulb.views.forms.programs.listeners to javafx.fxml;
-    opens ulb.views.forms.programs.customcomponents to javafx.fxml;
     opens ulb.views.forms.programs.customcomponents.exerciseselection to javafx.fxml;
-    opens ulb.views.forms.exercises to javafx.fxml;
     exports ulb.views.forms.exercises.viewcontrollers;
     opens ulb.views.forms.exercises.viewcontrollers to javafx.fxml;
     exports ulb.views.forms.exercises.listeners;

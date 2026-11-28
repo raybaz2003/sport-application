@@ -1,5 +1,7 @@
 # VitalFit — workout planner (JavaFX desktop app)
 
+[![CI](https://github.com/raybaz2003/sport-application/actions/workflows/ci.yml/badge.svg)](https://github.com/raybaz2003/sport-application/actions/workflows/ci.yml)
+
 A desktop application to create exercises, build training programs and follow a guided workout
 session with built-in timers. Written in **Java 21** with **JavaFX**, structured with an MVC
 architecture, and covered by unit tests.
@@ -48,7 +50,7 @@ src/main/java/ulb/
 │   └── exceptions/           # Typed exceptions for invalid fields and storage errors
 └── views/                    # FXML view controllers and custom JavaFX components
 src/main/resources/           # FXML layouts (forms, training screens) and images
-src/test/java/                # 28 JUnit 5 / Mockito test classes (models, services, repositories)
+src/test/java/                # 28 JUnit 5 / Mockito test classes, 145 tests (models, services, repositories)
 data/default User/            # Sample data: 11 exercises, 6 categories, 3 programs
 ```
 
@@ -82,6 +84,8 @@ Run Maven from the repository root: the app reads and writes its data in `./data
 ```bash
 mvn test
 ```
+
+GitHub Actions compiles the project and runs the 145 unit tests on JDK 21 for every push.
 
 ### Build a standalone JAR
 
