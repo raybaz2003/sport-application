@@ -17,6 +17,14 @@ Maven · JUnit 5 · Mockito
 
 ---
 
+## Screenshots
+
+| Exercise details | Creating an exercise |
+|---|---|
+| ![Exercise details: category, description, type, difficulty and muscles worked](docs/screenshots/exercise-details.png) | ![New exercise form with the muscle picker](docs/screenshots/exercise-form.png) |
+| **Training program** | **Guided workout** |
+| ![A training program with its exercises and pauses](docs/screenshots/program.png) | ![A workout in progress: instructions, sets left and progress bar](docs/screenshots/workout.png) |
+
 ## Features
 
 - **Exercises.** Create exercises with a name, a description, a difficulty level, a category
