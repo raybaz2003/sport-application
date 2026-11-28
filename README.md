@@ -6,9 +6,11 @@ A desktop application to create exercises, build training programs and follow a 
 session with built-in timers. Written in **Java 21** with **JavaFX**, structured with an MVC
 architecture, and covered by unit tests.
 
-> University team project — *INFO-F307 Software Engineering and Project Management*,
-> Université libre de Bruxelles (ULB), 2023–2024. Developed in a student team following
-> Extreme Programming (XP): short iterations, user stories, client meetings and continuous integration.
+> **My role** (team project, *INFO-F307 Software Engineering and Project Management*, Université
+> libre de Bruxelles, 2023–2024): the team worked in weekly Extreme Programming iterations (user
+> stories, client meetings, continuous integration), each member taking on stories every week.
+> On top of my own stories, I refactored the code across every package and file of the project,
+> which gave me a working knowledge of the entire code base.
 
 **Languages and technologies:** Java 21 · JavaFX 21 (FXML) · ControlsFX · Jackson (JSON) ·
 Maven · JUnit 5 · Mockito
