@@ -1,0 +1,96 @@
+# Sport Training Planner — JavaFX desktop app
+
+A desktop application to create exercises, build training programs and follow a guided workout
+session with built-in timers. Written in **Java 21** with **JavaFX**, structured with an MVC
+architecture, and covered by unit tests.
+
+> University team project — *INFO-F307 Software Engineering and Project Management*,
+> Université libre de Bruxelles (ULB), 2023–2024. Developed in a student team following
+> Extreme Programming (XP): short iterations, user stories, client meetings and continuous integration.
+
+**Languages and technologies:** Java 21 · JavaFX 21 (FXML) · ControlsFX · Jackson (JSON) ·
+Maven · JUnit 5 · Mockito
+
+The user interface is in French.
+
+---
+
+## Features
+
+- **Exercises.** Create exercises with a name, a description, a difficulty level, a category
+  (which groups variants of the same exercise, e.g. push-ups) and the muscles they work, picked on
+  a muscle grid (19 muscle groups). Each exercise has a type: repetitions, distance (m),
+  duration (s) or pause (s).
+- **Training programs.** Build a program by choosing existing exercises and setting, for each one,
+  the repetitions, distance or duration, the number of series and the rest time. Programs can be
+  opened again and modified.
+- **Guided training session.** Start a program and the app walks you through it exercise by
+  exercise. Timed exercises and pauses run on an automatic countdown; repetition exercises wait
+  for you to confirm. A summary screen closes the session.
+- **Local storage.** Everything is saved as JSON files in `data/default User/` (exercises,
+  programs, categories, muscles), so the app works offline without a database server.
+- **Input validation.** Invalid names, empty muscle selections, missing exercises and similar
+  errors are caught with dedicated exceptions and shown to the user.
+
+## Architecture
+
+The code follows **Model–View–Controller**, with a few classic design patterns:
+
+```
+src/main/java/ulb/
+├── Main.java                 # Entry point
+├── controllers/
+│   ├── core/                 # Base Controller, listener interfaces, a Visitor used to build controllers
+│   ├── factories/            # Factory classes that create each controller with its view and services
+│   └── specific/             # Sidebar, entry list, exercise/program forms, training session
+├── models/
+│   ├── forms/                # Domain objects: ExerciseForm, ProgramForm, ExerciseInProgram, ExerciseType…
+│   ├── services/             # Business logic behind interfaces (IExerciseFormService, IProgramFormService)
+│   ├── repositories/json/    # JSON persistence with Jackson, behind repository interfaces
+│   └── exceptions/           # Typed exceptions for invalid fields and storage errors
+└── views/                    # FXML view controllers and custom JavaFX components
+src/main/resources/           # FXML layouts (forms, training screens) and images
+src/test/java/                # 28 JUnit 5 / Mockito test classes (models, services, repositories)
+data/default User/            # Sample data loaded at start-up
+```
+
+- **Repository + Service layers** keep storage (JSON files) separate from business rules, so the
+  storage could be swapped for a database without touching the UI.
+- **Factories and a Visitor** build controllers and wire them to their views, which keeps the
+  main controller small.
+- **Listener interfaces** connect views to controllers, so views never call business code directly.
+
+## How to run
+
+### Requirements
+
+- **JDK 21** (e.g. [Eclipse Temurin 21](https://adoptium.net/))
+- **Maven 3.9+**
+
+JavaFX is downloaded automatically by Maven, so you don't need to install it separately.
+
+### Run from source
+
+```bash
+git clone https://github.com/raybaz2003/sport-application.git
+cd sport-application
+mvn clean javafx:run
+```
+
+Run Maven from the repository root: the app reads and writes its data in `./data/default User/`.
+
+### Run the tests
+
+```bash
+mvn test
+```
+
+### Build a standalone JAR
+
+```bash
+mvn clean package
+java -jar target/infof307-1.0-SNAPSHOT-jar-with-dependencies.jar
+```
+
+Launch the JAR from a folder that contains the `data/` directory (for example the repository root),
+otherwise the app starts without its sample data.
