@@ -11,6 +11,9 @@ architecture, and covered by unit tests.
 > stories, client meetings, continuous integration), each member taking on stories every week.
 > On top of my own stories, I refactored the code across every package and file of the project,
 > which gave me a working knowledge of the entire code base.
+>
+> An AI assistant was used only afterwards, in November 2026, to translate the project to English,
+> document it, set up CI and fix a few bugs.
 
 **Languages and technologies:** Java 21 · JavaFX 21 (FXML) · ControlsFX · Jackson (JSON) ·
 Maven · JUnit 5 · Mockito
